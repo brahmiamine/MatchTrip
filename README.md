@@ -2,7 +2,7 @@
 
 Application React + Vite sur GitHub Pages pour trouver un week-end de football depuis Paris.
 
-**251 matchs de championnat** à partir du 11 novembre 2026 et jusqu’aux journées de fin janvier 2027, pour les **56 clubs receveurs déjà sélectionnés** : France (26), Belgique (8), Pays-Bas (62), Espagne (45), Italie (70) et Allemagne (40). Le contrôle Internet du 11 novembre a retiré 106 anciens matchs et ajouté janvier ; les **20 rencontres programmées du lundi au jeudi** ont ensuite été supprimées à la demande de l’utilisateur. Le catalogue conserve **121 rencontres de janvier**, 185 dates/heures confirmées et 66 fenêtres provisoires. [Détail et sources de chaque match](docs/fixtures-audit-2026-11-11.md).
+**311 matchs de championnat** du 22 décembre 2026 au 31 mars 2027, pour les **56 clubs receveurs déjà sélectionnés** : France, Belgique, Pays-Bas, Espagne, Italie et Allemagne. Contrôle du 22 décembre : les matchs déjà joués (jusqu'au 21 décembre) ont été retirés, février et mars ajoutés, les dates et heures recoupées entre ESPN et Flashscore (33 rencontres de la prochaine journée sans écart) et les calendriers officiels. Le catalogue compte 122 dates/heures confirmées et 189 fenêtres provisoires (les calendriers officiels ne publient pas encore les heures de février–mars en Espagne, Italie, Pays-Bas et France). Les matchs reprogrammés du lundi au jeudi sont retirés. Preuves match par match : [docs/data/fixtures-catalogue-2026-12-22.json](docs/data/fixtures-catalogue-2026-12-22.json) ; historique : [détail du 11 novembre](docs/fixtures-audit-2026-11-11.md).
 
 **Affichage vendredi–dimanche uniquement :** « Week-ends : Tous » signifie tous les week-ends. Les dates provisoires pouvant déborder en semaine sont masquées. Les fenêtres entièrement comprises entre vendredi et dimanche restent visibles, avec leur incertitude ; elles ne passent pas un filtre de jour précis. Les filtres d’heures et les plages horaires n’acceptent que des heures confirmées. Une période de dates doit contenir toute la fenêtre provisoire pour l’afficher.
 
@@ -21,7 +21,7 @@ Application React + Vite sur GitHub Pages pour trouver un week-end de football d
 - **Allemagne :** Cologne / Leverkusen / Mönchengladbach ; Dortmund / Schalke ; Francfort / Mayence ; Munich / Augsbourg.
 - Venise / Udine reste visible dans la liste sans combinaison automatique. Les **18 rencontres non localisées** de « Autres villes italiennes » ont été retirées du catalogue et des données du projet Test.
 
-**Dates non définitives :** 38 matchs espagnols, 21 italiens, 2 belges et 5 allemands restent sans programmation exacte. Leur heure est vide et leur fenêtre de dates explicite ; ils sont exclus des combinaisons automatiques. Les fenêtres vendredi–lundi des dernières journées de janvier peuvent inclure le 1er février. Les dates et heures allemandes de décembre sont désormais publiées.
+**Dates non définitives :** les rencontres sans heure officielle gardent une fenêtre vendredi–lundi et sont exclues des combinaisons automatiques.
 
 ## Installer
 ```bash

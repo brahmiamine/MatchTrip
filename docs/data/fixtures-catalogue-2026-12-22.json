@@ -1,0 +1,2860 @@
+{
+  "checked_at": "2026-12-22T09:55:06.018076+00:00",
+  "cutoff": "2026-12-22",
+  "through": "2027-03-31",
+  "timezone": "Europe/Paris",
+  "counts": {
+    "total": 311,
+    "january": 119,
+    "february": 105,
+    "march": 86,
+    "confirmed": 122,
+    "provisional": 189
+  },
+  "reviewed_clubs": {
+    "Belgique": [
+      "Anderlecht",
+      "Union SG"
+    ],
+    "Italie": [
+      "AC Milan",
+      "AS Roma",
+      "Atalanta",
+      "Bologna",
+      "Como",
+      "Frosinone",
+      "Inter Milan",
+      "Juventus",
+      "Lazio",
+      "Monza",
+      "Parma",
+      "Sassuolo",
+      "Torino",
+      "Udinese",
+      "Venezia"
+    ],
+    "France": [
+      "Auxerre",
+      "Le Havre",
+      "Le Mans",
+      "Lens",
+      "PSG",
+      "Paris FC",
+      "Troyes"
+    ],
+    "Espagne": [
+      "Atlético Madrid",
+      "Espanyol",
+      "FC Barcelone",
+      "Getafe",
+      "Levante",
+      "Rayo Vallecano",
+      "Real Madrid",
+      "Valencia CF",
+      "Villarreal"
+    ],
+    "Allemagne": [
+      "1. FC Cologne",
+      "Bayer Leverkusen",
+      "Bayern Munich",
+      "Borussia Dortmund",
+      "Borussia Mönchengladbach",
+      "Eintracht Frankfurt",
+      "FC Augsburg",
+      "FSV Mainz 05",
+      "Schalke 04"
+    ],
+    "Pays-Bas": [
+      "ADO Den Haag",
+      "AZ Alkmaar",
+      "Ajax",
+      "Excelsior Rotterdam",
+      "FC Groningen",
+      "Feyenoord",
+      "Go Ahead Eagles",
+      "PEC Zwolle",
+      "PSV",
+      "SC Cambuur",
+      "Sparta Rotterdam",
+      "Telstar",
+      "Willem II",
+      "sc Heerenveen"
+    ]
+  },
+  "fixtures": [
+    {
+      "fixture_key": "2026-12-27-anderlecht-saint-trond",
+      "event_id": "401878901",
+      "kickoff_utc": "2026-12-27T12:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202612&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202612&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-02-as-roma-frosinone",
+      "event_id": "401875076",
+      "kickoff_utc": "2027-01-02T17:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-02-monza-ac-milan",
+      "event_id": "401874986",
+      "kickoff_utc": "2027-01-02T19:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-02-torino-venezia",
+      "event_id": "401875042",
+      "kickoff_utc": "2027-01-02T14:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-02-troyes-rennes",
+      "event_id": "401876360",
+      "kickoff_utc": "2027-01-02T20:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-03-espanyol-fc-barcelone",
+      "event_id": "401882754",
+      "kickoff_utc": "2027-01-02T20:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "official_source_url": "https://www.flashscore.com/football/spain/laliga/fixtures/"
+    },
+    {
+      "fixture_key": "2027-01-03-levante-valencia-cf",
+      "event_id": "401882753",
+      "kickoff_utc": "2027-01-02T15:15Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "official_source_url": "https://www.flashscore.com/football/spain/laliga/fixtures/"
+    },
+    {
+      "fixture_key": "2027-01-03-rayo-vallecano-atletico-madrid",
+      "event_id": "401882750",
+      "kickoff_utc": "2027-01-02T13:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "official_source_url": "https://www.laliga.com/noticias/horarios-de-la-decimoctava-jornada-de-laliga-ea-sports-2026-27"
+    },
+    {
+      "fixture_key": "2027-01-02-paris-fc-le-havre",
+      "event_id": "401876362",
+      "kickoff_utc": "2027-01-03T16:15Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-03-bologna-juventus",
+      "event_id": "401875000",
+      "kickoff_utc": "2027-01-03T19:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-03-como-lecce",
+      "event_id": "401874830",
+      "kickoff_utc": "2027-01-03T14:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-03-inter-milan-sassuolo",
+      "event_id": "401874793",
+      "kickoff_utc": "2027-01-03T11:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-03-le-mans-lyon",
+      "event_id": "401876366",
+      "kickoff_utc": "2027-01-03T14:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-03-lens-psg",
+      "event_id": "401876359",
+      "kickoff_utc": "2027-01-03T19:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-03-parma-napoli",
+      "event_id": "401875020",
+      "kickoff_utc": "2027-01-03T17:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-03-real-madrid-getafe",
+      "event_id": "401882749",
+      "kickoff_utc": "2027-01-03T15:15Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "official_source_url": "https://www.flashscore.com/football/spain/laliga/fixtures/"
+    },
+    {
+      "fixture_key": "2027-01-03-udinese-atalanta",
+      "event_id": "401874770",
+      "kickoff_utc": "2027-01-03T14:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-03-villarreal-seville",
+      "event_id": "401882747",
+      "kickoff_utc": "2027-01-03T13:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "official_source_url": "https://www.flashscore.com/football/spain/laliga/fixtures/"
+    },
+    {
+      "fixture_key": "2027-01-08-borussia-dortmund-fsv-mainz-05",
+      "event_id": "401884691",
+      "kickoff_utc": "2027-01-08T19:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-09-1-fc-cologne-sc-freiburg",
+      "event_id": "401884685",
+      "kickoff_utc": "2027-01-09T14:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-09-as-roma-ac-milan",
+      "event_id": "401875089",
+      "kickoff_utc": "2027-01-09T17:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-09-az-alkmaar-sc-heerenveen",
+      "event_id": "401875498",
+      "kickoff_utc": "2027-01-09T20:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-09-bologna-genoa",
+      "event_id": "401874997",
+      "kickoff_utc": "2027-01-09T19:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-09-borussia-monchengladbach-bayern-munich",
+      "event_id": "401884687",
+      "kickoff_utc": "2027-01-09T17:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-09-eintracht-frankfurt-schalke-04",
+      "event_id": "401884688",
+      "kickoff_utc": "2027-01-09T14:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-09-monza-frosinone",
+      "event_id": "401874794",
+      "kickoff_utc": "2027-01-09T14:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-09-pec-zwolle-fc-utrecht",
+      "event_id": "401875500",
+      "kickoff_utc": "2027-01-09T17:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-09-sparta-rotterdam-excelsior-rotterdam",
+      "event_id": "401875501",
+      "kickoff_utc": "2027-01-09T15:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-09-willem-ii-ajax",
+      "event_id": "401875499",
+      "kickoff_utc": "2027-01-09T19:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-10-atletico-madrid-racing-santander",
+      "event_id": "401882744",
+      "kickoff_utc": "2027-01-09T13:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-10-real-madrid-levante",
+      "event_id": "401882739",
+      "kickoff_utc": "2027-01-09T20:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-10-valencia-cf-malaga",
+      "event_id": "401882737",
+      "kickoff_utc": "2027-01-09T17:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-10-ado-den-haag-telstar",
+      "event_id": "401875496",
+      "kickoff_utc": "2027-01-10T13:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-10-como-lazio",
+      "event_id": "401874805",
+      "kickoff_utc": "2027-01-10T11:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-10-espanyol-betis-seville",
+      "event_id": "401882741",
+      "kickoff_utc": "2027-01-10T15:15Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-10-fc-groningen-go-ahead-eagles",
+      "event_id": "401875494",
+      "kickoff_utc": "2027-01-10T15:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-10-feyenoord-psv",
+      "event_id": "401875495",
+      "kickoff_utc": "2027-01-10T13:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-10-inter-milan-juventus",
+      "event_id": "401875035",
+      "kickoff_utc": "2027-01-10T19:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-10-parma-venezia",
+      "event_id": "401875079",
+      "kickoff_utc": "2027-01-10T14:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-10-torino-atalanta",
+      "event_id": "401875015",
+      "kickoff_utc": "2027-01-10T17:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-17-atalanta-as-roma",
+      "event_id": "401875030",
+      "kickoff_utc": "2027-01-15T19:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-17-parma-inter-milan",
+      "event_id": "401875129",
+      "kickoff_utc": "2027-01-15T17:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-15-sc-heerenveen-sparta-rotterdam",
+      "event_id": "401875446",
+      "kickoff_utc": "2027-01-16T19:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-16-ado-den-haag-pec-zwolle",
+      "event_id": "401875493",
+      "kickoff_utc": "2027-01-16T19:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-16-auxerre-troyes",
+      "event_id": "401876357",
+      "kickoff_utc": "2027-01-16T19:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-16-borussia-dortmund-sc-freiburg",
+      "event_id": "401884673",
+      "kickoff_utc": "2027-01-16T14:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-16-borussia-monchengladbach-union-berlin",
+      "event_id": "401884668",
+      "kickoff_utc": "2027-01-16T14:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-16-eintracht-frankfurt-bayern-munich",
+      "event_id": "401884669",
+      "kickoff_utc": "2027-01-16T17:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-16-excelsior-rotterdam-feyenoord",
+      "event_id": "401875491",
+      "kickoff_utc": "2027-01-16T17:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-16-telstar-nec",
+      "event_id": "401875676",
+      "kickoff_utc": "2027-01-16T15:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-16-union-sg-raal-la-louviere",
+      "event_id": "401878894",
+      "kickoff_utc": "2027-01-16T17:15Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-17-lazio-bologna",
+      "event_id": "401874796",
+      "kickoff_utc": "2027-01-16T17:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-17-ac-milan-torino",
+      "event_id": "401875010",
+      "kickoff_utc": "2027-01-17T17:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-17-ajax-fc-groningen",
+      "event_id": "401875492",
+      "kickoff_utc": "2027-01-17T13:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-17-atletico-madrid-real-sociedad",
+      "event_id": "401882736",
+      "kickoff_utc": "2027-01-17T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-17-bayer-leverkusen-schalke-04",
+      "event_id": "401884670",
+      "kickoff_utc": "2027-01-17T16:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-17-fc-barcelone-elche",
+      "event_id": "401882733",
+      "kickoff_utc": "2027-01-17T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-17-getafe-athletic-bilbao",
+      "event_id": "401882732",
+      "kickoff_utc": "2027-01-17T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-17-go-ahead-eagles-az-alkmaar",
+      "event_id": "401875488",
+      "kickoff_utc": "2027-01-17T13:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-17-juventus-genoa",
+      "event_id": "401875059",
+      "kickoff_utc": "2027-01-17T19:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-17-levante-espanyol",
+      "event_id": "401882731",
+      "kickoff_utc": "2027-01-17T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-17-paris-fc-toulouse",
+      "event_id": "401876352",
+      "kickoff_utc": "2027-01-17T14:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-17-rayo-vallecano-seville",
+      "event_id": "401882728",
+      "kickoff_utc": "2027-01-17T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-17-sassuolo-monza",
+      "event_id": "401874818",
+      "kickoff_utc": "2027-01-17T14:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-17-sc-cambuur-willem-ii",
+      "event_id": "401875447",
+      "kickoff_utc": "2027-01-17T15:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-17-villarreal-alaves",
+      "event_id": "401882727",
+      "kickoff_utc": "2027-01-17T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-22-excelsior-rotterdam-fortuna-sittard",
+      "event_id": "401875673",
+      "kickoff_utc": "2027-01-22T19:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-22-troyes-monaco",
+      "event_id": "401876341",
+      "kickoff_utc": "2027-01-22T19:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-24-bologna-atalanta",
+      "event_id": "401875024",
+      "kickoff_utc": "2027-01-22T19:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-23-ajax-telstar",
+      "event_id": "401875675",
+      "kickoff_utc": "2027-01-23T15:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-23-borussia-monchengladbach-rb-leipzig",
+      "event_id": "401884660",
+      "kickoff_utc": "2027-01-23T14:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-23-feyenoord-pec-zwolle",
+      "event_id": "401875671",
+      "kickoff_utc": "2027-01-23T17:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-23-le-mans-angers",
+      "event_id": "401876348",
+      "kickoff_utc": "2027-01-23T19:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-23-lens-brest",
+      "event_id": "401876347",
+      "kickoff_utc": "2027-01-23T19:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-23-psg-auxerre",
+      "event_id": "401876344",
+      "kickoff_utc": "2027-01-23T19:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-23-psv-ado-den-haag",
+      "event_id": "401875668",
+      "kickoff_utc": "2027-01-23T20:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-23-schalke-04-fc-augsburg",
+      "event_id": "401884657",
+      "kickoff_utc": "2027-01-23T14:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-24-as-roma-udinese",
+      "event_id": "401874824",
+      "kickoff_utc": "2027-01-23T19:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-24-inter-milan-venezia",
+      "event_id": "401874856",
+      "kickoff_utc": "2027-01-23T17:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-23-union-sg-beveren",
+      "event_id": "401878884",
+      "kickoff_utc": "2027-01-24T15:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-24-az-alkmaar-fc-utrecht",
+      "event_id": "401875674",
+      "kickoff_utc": "2027-01-24T15:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-24-bayer-leverkusen-sv-elversberg",
+      "event_id": "401884662",
+      "kickoff_utc": "2027-01-24T16:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-24-como-napoli",
+      "event_id": "401874804",
+      "kickoff_utc": "2027-01-24T14:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-24-eintracht-frankfurt-union-berlin",
+      "event_id": "401884661",
+      "kickoff_utc": "2027-01-24T14:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-24-espanyol-villarreal",
+      "event_id": "401882722",
+      "kickoff_utc": "2027-01-24T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-24-frosinone-ac-milan",
+      "event_id": "401875061",
+      "kickoff_utc": "2027-01-24T17:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-24-getafe-osasuna",
+      "event_id": "401882721",
+      "kickoff_utc": "2027-01-24T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-24-go-ahead-eagles-sc-cambuur",
+      "event_id": "401875670",
+      "kickoff_utc": "2027-01-24T11:15Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-24-juventus-cagliari",
+      "event_id": "401875012",
+      "kickoff_utc": "2027-01-24T19:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-24-le-havre-rennes",
+      "event_id": "401876349",
+      "kickoff_utc": "2027-01-24T14:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-24-real-madrid-betis-seville",
+      "event_id": "401882719",
+      "kickoff_utc": "2027-01-24T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-24-sparta-rotterdam-fc-groningen",
+      "event_id": "401875667",
+      "kickoff_utc": "2027-01-24T13:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-24-valencia-cf-seville",
+      "event_id": "401882717",
+      "kickoff_utc": "2027-01-24T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-30-fc-augsburg-eintracht-frankfurt",
+      "event_id": "401884651",
+      "kickoff_utc": "2027-01-29T19:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-30-ado-den-haag-go-ahead-eagles",
+      "event_id": "401875666",
+      "kickoff_utc": "2027-01-30T17:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-30-bayern-munich-schalke-04",
+      "event_id": "401884655",
+      "kickoff_utc": "2027-01-30T17:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-30-fsv-mainz-05-hamburger-sv",
+      "event_id": "401884650",
+      "kickoff_utc": "2027-01-30T14:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-30-le-mans-nice",
+      "event_id": "401876338",
+      "kickoff_utc": "2027-01-30T19:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-30-paris-fc-auxerre",
+      "event_id": "401876334",
+      "kickoff_utc": "2027-01-30T19:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-30-pec-zwolle-fortuna-sittard",
+      "event_id": "401875661",
+      "kickoff_utc": "2027-01-30T20:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-30-sparta-rotterdam-telstar",
+      "event_id": "401875659",
+      "kickoff_utc": "2027-01-30T15:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-30-willem-ii-psv",
+      "event_id": "401875658",
+      "kickoff_utc": "2027-01-30T19:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-30-1-fc-cologne-vfb-stuttgart",
+      "event_id": "401884648",
+      "kickoff_utc": "2027-01-31T18:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-30-anderlecht-la-gantoise",
+      "event_id": "401878874",
+      "kickoff_utc": "2027-01-31T17:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-30-borussia-dortmund-tsg-hoffenheim",
+      "event_id": "401884654",
+      "kickoff_utc": "2027-01-31T16:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-31-ac-milan-juventus",
+      "event_id": "401875078",
+      "kickoff_utc": "2027-01-31T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-31-atalanta-fiorentina",
+      "event_id": "401875109",
+      "kickoff_utc": "2027-01-31T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-31-atletico-madrid-espanyol",
+      "event_id": "401882716",
+      "kickoff_utc": "2027-01-31T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-31-az-alkmaar-feyenoord",
+      "event_id": "401875665",
+      "kickoff_utc": "2027-01-31T13:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-31-fc-barcelone-valencia-cf",
+      "event_id": "401882713",
+      "kickoff_utc": "2027-01-31T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-31-fc-groningen-nec",
+      "event_id": "401875664",
+      "kickoff_utc": "2027-01-31T15:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-31-lazio-venezia",
+      "event_id": "401874809",
+      "kickoff_utc": "2027-01-31T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-31-levante-real-sociedad",
+      "event_id": "401882712",
+      "kickoff_utc": "2027-01-31T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-31-monza-as-roma",
+      "event_id": "401875043",
+      "kickoff_utc": "2027-01-31T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-31-rayo-vallecano-real-madrid",
+      "event_id": "401882709",
+      "kickoff_utc": "2027-01-31T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-31-sassuolo-como",
+      "event_id": "401874806",
+      "kickoff_utc": "2027-01-31T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-31-sc-heerenveen-ajax",
+      "event_id": "401875660",
+      "kickoff_utc": "2027-01-31T11:15Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-31-torino-frosinone",
+      "event_id": "401874867",
+      "kickoff_utc": "2027-01-31T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-31-udinese-bologna",
+      "event_id": "401875102",
+      "kickoff_utc": "2027-01-31T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2027-01-31-villarreal-racing-santander",
+      "event_id": "401882707",
+      "kickoff_utc": "2027-01-31T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202701&limit=1000"
+    },
+    {
+      "fixture_key": "2026-12-06-ado-den-haag-excelsior-rotterdam",
+      "event_id": "401875529",
+      "kickoff_utc": "2027-02-05T20:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876324",
+      "event_id": "401876324",
+      "kickoff_utc": "2027-02-06T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876329",
+      "event_id": "401876329",
+      "kickoff_utc": "2027-02-06T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876330",
+      "event_id": "401876330",
+      "kickoff_utc": "2027-02-06T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876331",
+      "event_id": "401876331",
+      "kickoff_utc": "2027-02-06T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884639",
+      "event_id": "401884639",
+      "kickoff_utc": "2027-02-06T14:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884642",
+      "event_id": "401884642",
+      "kickoff_utc": "2027-02-06T14:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884643",
+      "event_id": "401884643",
+      "kickoff_utc": "2027-02-06T14:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884644",
+      "event_id": "401884644",
+      "kickoff_utc": "2027-02-06T14:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874812",
+      "event_id": "401874812",
+      "kickoff_utc": "2027-02-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874871",
+      "event_id": "401874871",
+      "kickoff_utc": "2027-02-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874876",
+      "event_id": "401874876",
+      "kickoff_utc": "2027-02-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875025",
+      "event_id": "401875025",
+      "kickoff_utc": "2027-02-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875037",
+      "event_id": "401875037",
+      "kickoff_utc": "2027-02-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875054",
+      "event_id": "401875054",
+      "kickoff_utc": "2027-02-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875069",
+      "event_id": "401875069",
+      "kickoff_utc": "2027-02-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875091",
+      "event_id": "401875091",
+      "kickoff_utc": "2027-02-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876323",
+      "event_id": "401876323",
+      "kickoff_utc": "2027-02-07T19:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401878862",
+      "event_id": "401878862",
+      "kickoff_utc": "2027-02-07T15:00Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882697",
+      "event_id": "401882697",
+      "kickoff_utc": "2027-02-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882699",
+      "event_id": "401882699",
+      "kickoff_utc": "2027-02-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882701",
+      "event_id": "401882701",
+      "kickoff_utc": "2027-02-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884646",
+      "event_id": "401884646",
+      "kickoff_utc": "2027-02-07T14:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875656",
+      "event_id": "401875656",
+      "kickoff_utc": "2027-02-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875657",
+      "event_id": "401875657",
+      "kickoff_utc": "2027-02-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875703",
+      "event_id": "401875703",
+      "kickoff_utc": "2027-02-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875704",
+      "event_id": "401875704",
+      "kickoff_utc": "2027-02-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875705",
+      "event_id": "401875705",
+      "kickoff_utc": "2027-02-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875706",
+      "event_id": "401875706",
+      "kickoff_utc": "2027-02-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875707",
+      "event_id": "401875707",
+      "kickoff_utc": "2027-02-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875709",
+      "event_id": "401875709",
+      "kickoff_utc": "2027-02-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876315",
+      "event_id": "401876315",
+      "kickoff_utc": "2027-02-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876320",
+      "event_id": "401876320",
+      "kickoff_utc": "2027-02-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876322",
+      "event_id": "401876322",
+      "kickoff_utc": "2027-02-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884630",
+      "event_id": "401884630",
+      "kickoff_utc": "2027-02-13T17:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884632",
+      "event_id": "401884632",
+      "kickoff_utc": "2027-02-13T14:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884637",
+      "event_id": "401884637",
+      "kickoff_utc": "2027-02-13T14:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874833",
+      "event_id": "401874833",
+      "kickoff_utc": "2027-02-14T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874985",
+      "event_id": "401874985",
+      "kickoff_utc": "2027-02-14T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874998",
+      "event_id": "401874998",
+      "kickoff_utc": "2027-02-14T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875027",
+      "event_id": "401875027",
+      "kickoff_utc": "2027-02-14T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875041",
+      "event_id": "401875041",
+      "kickoff_utc": "2027-02-14T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875105",
+      "event_id": "401875105",
+      "kickoff_utc": "2027-02-14T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875116",
+      "event_id": "401875116",
+      "kickoff_utc": "2027-02-14T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401878856",
+      "event_id": "401878856",
+      "kickoff_utc": "2027-02-14T17:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882687",
+      "event_id": "401882687",
+      "kickoff_utc": "2027-02-14T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882688",
+      "event_id": "401882688",
+      "kickoff_utc": "2027-02-14T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882691",
+      "event_id": "401882691",
+      "kickoff_utc": "2027-02-14T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882694",
+      "event_id": "401882694",
+      "kickoff_utc": "2027-02-14T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884633",
+      "event_id": "401884633",
+      "kickoff_utc": "2027-02-14T14:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884621",
+      "event_id": "401884621",
+      "kickoff_utc": "2027-02-19T19:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875694",
+      "event_id": "401875694",
+      "kickoff_utc": "2027-02-20T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875695",
+      "event_id": "401875695",
+      "kickoff_utc": "2027-02-20T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875696",
+      "event_id": "401875696",
+      "kickoff_utc": "2027-02-20T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875698",
+      "event_id": "401875698",
+      "kickoff_utc": "2027-02-20T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875701",
+      "event_id": "401875701",
+      "kickoff_utc": "2027-02-20T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875702",
+      "event_id": "401875702",
+      "kickoff_utc": "2027-02-20T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876307",
+      "event_id": "401876307",
+      "kickoff_utc": "2027-02-20T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876311",
+      "event_id": "401876311",
+      "kickoff_utc": "2027-02-20T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876312",
+      "event_id": "401876312",
+      "kickoff_utc": "2027-02-20T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884625",
+      "event_id": "401884625",
+      "kickoff_utc": "2027-02-20T17:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884628",
+      "event_id": "401884628",
+      "kickoff_utc": "2027-02-20T14:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874797",
+      "event_id": "401874797",
+      "kickoff_utc": "2027-02-21T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874816",
+      "event_id": "401874816",
+      "kickoff_utc": "2027-02-21T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874819",
+      "event_id": "401874819",
+      "kickoff_utc": "2027-02-21T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874841",
+      "event_id": "401874841",
+      "kickoff_utc": "2027-02-21T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875050",
+      "event_id": "401875050",
+      "kickoff_utc": "2027-02-21T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875066",
+      "event_id": "401875066",
+      "kickoff_utc": "2027-02-21T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875143",
+      "event_id": "401875143",
+      "kickoff_utc": "2027-02-21T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875146",
+      "event_id": "401875146",
+      "kickoff_utc": "2027-02-21T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401878848",
+      "event_id": "401878848",
+      "kickoff_utc": "2027-02-21T12:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882677",
+      "event_id": "401882677",
+      "kickoff_utc": "2027-02-21T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882679",
+      "event_id": "401882679",
+      "kickoff_utc": "2027-02-21T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882681",
+      "event_id": "401882681",
+      "kickoff_utc": "2027-02-21T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882682",
+      "event_id": "401882682",
+      "kickoff_utc": "2027-02-21T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882684",
+      "event_id": "401882684",
+      "kickoff_utc": "2027-02-21T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884624",
+      "event_id": "401884624",
+      "kickoff_utc": "2027-02-21T14:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884626",
+      "event_id": "401884626",
+      "kickoff_utc": "2027-02-21T18:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875685",
+      "event_id": "401875685",
+      "kickoff_utc": "2027-02-27T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875686",
+      "event_id": "401875686",
+      "kickoff_utc": "2027-02-27T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875687",
+      "event_id": "401875687",
+      "kickoff_utc": "2027-02-27T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875688",
+      "event_id": "401875688",
+      "kickoff_utc": "2027-02-27T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875691",
+      "event_id": "401875691",
+      "kickoff_utc": "2027-02-27T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875692",
+      "event_id": "401875692",
+      "kickoff_utc": "2027-02-27T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875693",
+      "event_id": "401875693",
+      "kickoff_utc": "2027-02-27T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876297",
+      "event_id": "401876297",
+      "kickoff_utc": "2027-02-27T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876302",
+      "event_id": "401876302",
+      "kickoff_utc": "2027-02-27T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876304",
+      "event_id": "401876304",
+      "kickoff_utc": "2027-02-27T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884612",
+      "event_id": "401884612",
+      "kickoff_utc": "2027-02-27T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884613",
+      "event_id": "401884613",
+      "kickoff_utc": "2027-02-27T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884614",
+      "event_id": "401884614",
+      "kickoff_utc": "2027-02-27T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884619",
+      "event_id": "401884619",
+      "kickoff_utc": "2027-02-27T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874823",
+      "event_id": "401874823",
+      "kickoff_utc": "2027-02-28T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874839",
+      "event_id": "401874839",
+      "kickoff_utc": "2027-02-28T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874844",
+      "event_id": "401874844",
+      "kickoff_utc": "2027-02-28T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874852",
+      "event_id": "401874852",
+      "kickoff_utc": "2027-02-28T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875040",
+      "event_id": "401875040",
+      "kickoff_utc": "2027-02-28T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875077",
+      "event_id": "401875077",
+      "kickoff_utc": "2027-02-28T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875088",
+      "event_id": "401875088",
+      "kickoff_utc": "2027-02-28T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875090",
+      "event_id": "401875090",
+      "kickoff_utc": "2027-02-28T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876296",
+      "event_id": "401876296",
+      "kickoff_utc": "2027-02-28T19:45Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401878838",
+      "event_id": "401878838",
+      "kickoff_utc": "2027-02-28T17:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882668",
+      "event_id": "401882668",
+      "kickoff_utc": "2027-02-28T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882672",
+      "event_id": "401882672",
+      "kickoff_utc": "2027-02-28T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882673",
+      "event_id": "401882673",
+      "kickoff_utc": "2027-02-28T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202702&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875677",
+      "event_id": "401875677",
+      "kickoff_utc": "2027-03-06T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875678",
+      "event_id": "401875678",
+      "kickoff_utc": "2027-03-06T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875679",
+      "event_id": "401875679",
+      "kickoff_utc": "2027-03-06T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875681",
+      "event_id": "401875681",
+      "kickoff_utc": "2027-03-06T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875683",
+      "event_id": "401875683",
+      "kickoff_utc": "2027-03-06T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875684",
+      "event_id": "401875684",
+      "kickoff_utc": "2027-03-06T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875710",
+      "event_id": "401875710",
+      "kickoff_utc": "2027-03-06T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876287",
+      "event_id": "401876287",
+      "kickoff_utc": "2027-03-06T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876289",
+      "event_id": "401876289",
+      "kickoff_utc": "2027-03-06T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876290",
+      "event_id": "401876290",
+      "kickoff_utc": "2027-03-06T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876293",
+      "event_id": "401876293",
+      "kickoff_utc": "2027-03-06T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876294",
+      "event_id": "401876294",
+      "kickoff_utc": "2027-03-06T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884594",
+      "event_id": "401884594",
+      "kickoff_utc": "2027-03-06T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884596",
+      "event_id": "401884596",
+      "kickoff_utc": "2027-03-06T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884601",
+      "event_id": "401884601",
+      "kickoff_utc": "2027-03-06T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874834",
+      "event_id": "401874834",
+      "kickoff_utc": "2027-03-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874845",
+      "event_id": "401874845",
+      "kickoff_utc": "2027-03-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874855",
+      "event_id": "401874855",
+      "kickoff_utc": "2027-03-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875053",
+      "event_id": "401875053",
+      "kickoff_utc": "2027-03-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875082",
+      "event_id": "401875082",
+      "kickoff_utc": "2027-03-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875100",
+      "event_id": "401875100",
+      "kickoff_utc": "2027-03-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875139",
+      "event_id": "401875139",
+      "kickoff_utc": "2027-03-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401878830",
+      "event_id": "401878830",
+      "kickoff_utc": "2027-03-07T17:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882657",
+      "event_id": "401882657",
+      "kickoff_utc": "2027-03-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882658",
+      "event_id": "401882658",
+      "kickoff_utc": "2027-03-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882660",
+      "event_id": "401882660",
+      "kickoff_utc": "2027-03-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882661",
+      "event_id": "401882661",
+      "kickoff_utc": "2027-03-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882662",
+      "event_id": "401882662",
+      "kickoff_utc": "2027-03-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882665",
+      "event_id": "401882665",
+      "kickoff_utc": "2027-03-07T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875711",
+      "event_id": "401875711",
+      "kickoff_utc": "2027-03-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875712",
+      "event_id": "401875712",
+      "kickoff_utc": "2027-03-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875713",
+      "event_id": "401875713",
+      "kickoff_utc": "2027-03-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875715",
+      "event_id": "401875715",
+      "kickoff_utc": "2027-03-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875716",
+      "event_id": "401875716",
+      "kickoff_utc": "2027-03-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875717",
+      "event_id": "401875717",
+      "kickoff_utc": "2027-03-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875718",
+      "event_id": "401875718",
+      "kickoff_utc": "2027-03-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875719",
+      "event_id": "401875719",
+      "kickoff_utc": "2027-03-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876279",
+      "event_id": "401876279",
+      "kickoff_utc": "2027-03-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876283",
+      "event_id": "401876283",
+      "kickoff_utc": "2027-03-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876284",
+      "event_id": "401876284",
+      "kickoff_utc": "2027-03-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876286",
+      "event_id": "401876286",
+      "kickoff_utc": "2027-03-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884585",
+      "event_id": "401884585",
+      "kickoff_utc": "2027-03-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884587",
+      "event_id": "401884587",
+      "kickoff_utc": "2027-03-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884589",
+      "event_id": "401884589",
+      "kickoff_utc": "2027-03-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884590",
+      "event_id": "401884590",
+      "kickoff_utc": "2027-03-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884591",
+      "event_id": "401884591",
+      "kickoff_utc": "2027-03-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884592",
+      "event_id": "401884592",
+      "kickoff_utc": "2027-03-13T20:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874825",
+      "event_id": "401874825",
+      "kickoff_utc": "2027-03-14T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874851",
+      "event_id": "401874851",
+      "kickoff_utc": "2027-03-14T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874865",
+      "event_id": "401874865",
+      "kickoff_utc": "2027-03-14T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874872",
+      "event_id": "401874872",
+      "kickoff_utc": "2027-03-14T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875039",
+      "event_id": "401875039",
+      "kickoff_utc": "2027-03-14T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875060",
+      "event_id": "401875060",
+      "kickoff_utc": "2027-03-14T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875086",
+      "event_id": "401875086",
+      "kickoff_utc": "2027-03-14T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875144",
+      "event_id": "401875144",
+      "kickoff_utc": "2027-03-14T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401878824",
+      "event_id": "401878824",
+      "kickoff_utc": "2027-03-14T17:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882647",
+      "event_id": "401882647",
+      "kickoff_utc": "2027-03-14T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882651",
+      "event_id": "401882651",
+      "kickoff_utc": "2027-03-14T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882652",
+      "event_id": "401882652",
+      "kickoff_utc": "2027-03-14T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875720",
+      "event_id": "401875720",
+      "kickoff_utc": "2027-03-20T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875721",
+      "event_id": "401875721",
+      "kickoff_utc": "2027-03-20T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875722",
+      "event_id": "401875722",
+      "kickoff_utc": "2027-03-20T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875725",
+      "event_id": "401875725",
+      "kickoff_utc": "2027-03-20T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875727",
+      "event_id": "401875727",
+      "kickoff_utc": "2027-03-20T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875728",
+      "event_id": "401875728",
+      "kickoff_utc": "2027-03-20T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876270",
+      "event_id": "401876270",
+      "kickoff_utc": "2027-03-20T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876273",
+      "event_id": "401876273",
+      "kickoff_utc": "2027-03-20T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401876276",
+      "event_id": "401876276",
+      "kickoff_utc": "2027-03-20T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884576",
+      "event_id": "401884576",
+      "kickoff_utc": "2027-03-20T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884578",
+      "event_id": "401884578",
+      "kickoff_utc": "2027-03-20T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401884583",
+      "event_id": "401884583",
+      "kickoff_utc": "2027-03-20T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874807",
+      "event_id": "401874807",
+      "kickoff_utc": "2027-03-21T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874860",
+      "event_id": "401874860",
+      "kickoff_utc": "2027-03-21T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401874880",
+      "event_id": "401874880",
+      "kickoff_utc": "2027-03-21T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875049",
+      "event_id": "401875049",
+      "kickoff_utc": "2027-03-21T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875055",
+      "event_id": "401875055",
+      "kickoff_utc": "2027-03-21T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875068",
+      "event_id": "401875068",
+      "kickoff_utc": "2027-03-21T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875083",
+      "event_id": "401875083",
+      "kickoff_utc": "2027-03-21T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401875142",
+      "event_id": "401875142",
+      "kickoff_utc": "2027-03-21T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401878811",
+      "event_id": "401878811",
+      "kickoff_utc": "2027-03-21T17:30Z",
+      "time_valid": true,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882637",
+      "event_id": "401882637",
+      "kickoff_utc": "2027-03-21T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882638",
+      "event_id": "401882638",
+      "kickoff_utc": "2027-03-21T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882641",
+      "event_id": "401882641",
+      "kickoff_utc": "2027-03-21T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882643",
+      "event_id": "401882643",
+      "kickoff_utc": "2027-03-21T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882644",
+      "event_id": "401882644",
+      "kickoff_utc": "2027-03-21T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000"
+    },
+    {
+      "fixture_key": "espn-401882646",
+      "event_id": "401882646",
+      "kickoff_utc": "2027-03-21T18:00Z",
+      "time_valid": false,
+      "feed_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000",
+      "event_url": "https://site.web.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202703&limit=1000"
+    }
+  ],
+  "sources": [
+    "ESPN scoreboard (site.web.api.espn.com)",
+    "Flashscore (calendrier des prochaines journées, 33 rencontres recoupées sans écart)",
+    "Calendriers officiels KNVB, Bundesliga, LaLiga, Lega Serie A, LFP, Pro League"
+  ],
+  "removed_finished": [
+    "2026-11-27-fc-groningen-willem-ii",
+    "2026-11-27-venezia-bologna",
+    "2026-11-28-1-fc-cologne-sv-elversberg",
+    "2026-11-28-excelsior-rotterdam-telstar",
+    "2026-11-28-frosinone-parma",
+    "2026-11-28-fsv-mainz-05-union-berlin",
+    "2026-11-28-inter-milan-genoa",
+    "2026-11-28-le-havre-strasbourg",
+    "2026-11-28-le-mans-lille",
+    "2026-11-28-psg-lorient",
+    "2026-11-28-psv-go-ahead-eagles",
+    "2026-11-28-sc-cambuur-sparta-rotterdam",
+    "2026-11-28-torino-lazio",
+    "2026-11-29-ado-den-haag-fc-utrecht",
+    "2026-11-29-as-roma-monza",
+    "2026-11-29-auxerre-marseille",
+    "2026-11-29-borussia-dortmund-bayer-leverkusen",
+    "2026-11-29-como-juventus",
+    "2026-11-29-feyenoord-ajax",
+    "2026-11-29-levante-racing-santander",
+    "2026-11-29-pec-zwolle-az-alkmaar",
+    "2026-11-29-real-madrid-alaves",
+    "2026-11-29-sassuolo-napoli",
+    "2026-11-29-udinese-fiorentina",
+    "2026-11-29-union-sg-la-gantoise",
+    "2026-11-29-valencia-cf-osasuna",
+    "2026-12-04-bologna-as-roma",
+    "2026-12-04-telstar-groningen",
+    "2026-12-05-az-alkmaar-psv",
+    "2026-12-05-bayer-leverkusen-borussia-monchengladbach",
+    "2026-12-05-bayern-munich-sc-paderborn-07",
+    "2026-12-05-eintracht-frankfurt-werder-bremen",
+    "2026-12-05-fc-augsburg-1-fc-cologne",
+    "2026-12-05-frosinone-inter-milan",
+    "2026-12-05-lens-le-havre",
+    "2026-12-05-monza-como",
+    "2026-12-05-paris-fc-le-mans",
+    "2026-12-05-schalke-04-borussia-dortmund",
+    "2026-12-05-sparta-rotterdam-nec",
+    "2026-12-05-troyes-lyon",
+    "2026-12-05-willem-ii-feyenoord",
+    "2026-12-06-ac-milan-parma",
+    "2026-12-06-ado-den-haag-excelsior-rotterdam",
+    "2026-12-06-ajax-fc-utrecht",
+    "2026-12-06-atletico-madrid-betis-seville",
+    "2026-12-06-fc-barcelone-celta-vigo",
+    "2026-12-06-getafe-valence",
+    "2026-12-06-go-ahead-eagles-fc-twente",
+    "2026-12-06-juventus-udinese",
+    "2026-12-06-lazio-atalanta",
+    "2026-12-06-rayo-vallecano-levante",
+    "2026-12-06-sc-heerenveen-sc-cambuur",
+    "2026-12-06-villarreal-real-sociedad",
+    "2026-12-11-udinese-frosinone",
+    "2026-12-12-1-fc-cologne-rb-leipzig",
+    "2026-12-12-auxerre-toulouse",
+    "2026-12-12-borussia-dortmund-fc-augsburg",
+    "2026-12-12-borussia-monchengladbach-eintracht-frankfurt",
+    "2026-12-12-como-bologna",
+    "2026-12-12-fsv-mainz-05-sc-freiburg",
+    "2026-12-12-le-havre-le-mans",
+    "2026-12-12-pec-zwolle-excelsior-rotterdam",
+    "2026-12-12-psg-paris-fc",
+    "2026-12-12-sc-heerenveen-go-ahead-eagles",
+    "2026-12-13-ajax-sc-cambuur",
+    "2026-12-13-anderlecht-charleroi",
+    "2026-12-13-atletico-madrid-valence",
+    "2026-12-13-az-alkmaar-nec",
+    "2026-12-13-fc-groningen-feyenoord",
+    "2026-12-13-inter-milan-torino",
+    "2026-12-13-lazio-as-roma",
+    "2026-12-13-levante-alaves",
+    "2026-12-13-parma-fiorentina",
+    "2026-12-13-psv-telstar",
+    "2026-12-13-real-madrid-osasuna",
+    "2026-12-13-villarreal-rayo-vallecano",
+    "2026-12-13-willem-ii-ado-den-haag",
+    "2026-12-18-frosinone-lazio",
+    "2026-12-18-telstar-willem-ii",
+    "2026-12-19-ac-milan-como",
+    "2026-12-19-as-roma-juventus",
+    "2026-12-19-bayer-leverkusen-eintracht-frankfurt",
+    "2026-12-19-bayern-munich-werder-bremen",
+    "2026-12-19-excelsior-rotterdam-az-alkmaar",
+    "2026-12-19-fc-augsburg-sc-paderborn-07",
+    "2026-12-19-fsv-mainz-05-1-fc-cologne",
+    "2026-12-19-sassuolo-parma",
+    "2026-12-19-schalke-04-borussia-monchengladbach",
+    "2026-12-20-atalanta-napoli",
+    "2026-12-20-fc-barcelone-real-sociedad",
+    "2026-12-20-feyenoord-fc-twente",
+    "2026-12-20-getafe-levante",
+    "2026-12-20-go-ahead-eagles-ajax",
+    "2026-12-20-psv-pec-zwolle",
+    "2026-12-20-rayo-vallecano-malaga",
+    "2026-12-20-sc-cambuur-fc-groningen",
+    "2026-12-20-torino-cagliari",
+    "2026-12-20-union-sg-club-bruges",
+    "2026-12-20-valencia-cf-espanyol",
+    "2026-12-20-venezia-monza"
+  ],
+  "removed_midweek": [
+    "2027-01-17-venezia-frosinone",
+    "2027-01-24-monza-lazio"
+  ],
+  "rescheduled": [
+    [
+      "2027-01-10-atletico-madrid-racing-santander",
+      "2027-01-10",
+      null,
+      "2027-01-09",
+      "14:00"
+    ],
+    [
+      "2027-01-10-valencia-cf-malaga",
+      "2027-01-10",
+      null,
+      "2027-01-09",
+      "18:30"
+    ],
+    [
+      "2027-01-10-real-madrid-levante",
+      "2027-01-10",
+      null,
+      "2027-01-09",
+      "21:00"
+    ],
+    [
+      "2027-01-10-espanyol-betis-seville",
+      "2027-01-10",
+      null,
+      "2027-01-10",
+      "16:15"
+    ],
+    [
+      "2027-01-17-parma-inter-milan",
+      "2027-01-17",
+      null,
+      "2027-01-15",
+      "18:30"
+    ],
+    [
+      "2027-01-17-atalanta-as-roma",
+      "2027-01-17",
+      null,
+      "2027-01-15",
+      "20:45"
+    ],
+    [
+      "2027-01-17-lazio-bologna",
+      "2027-01-17",
+      null,
+      "2027-01-16",
+      "18:00"
+    ],
+    [
+      "2027-01-15-sc-heerenveen-sparta-rotterdam",
+      "2027-01-15",
+      "20:00:00",
+      "2027-01-16",
+      "20:00"
+    ],
+    [
+      "2027-01-17-sassuolo-monza",
+      "2027-01-17",
+      null,
+      "2027-01-17",
+      "15:00"
+    ],
+    [
+      "2027-01-17-ac-milan-torino",
+      "2027-01-17",
+      null,
+      "2027-01-17",
+      "18:00"
+    ],
+    [
+      "2027-01-17-juventus-genoa",
+      "2027-01-17",
+      null,
+      "2027-01-17",
+      "20:45"
+    ],
+    [
+      "2027-01-24-bologna-atalanta",
+      "2027-01-24",
+      null,
+      "2027-01-22",
+      "20:45"
+    ],
+    [
+      "2027-01-24-inter-milan-venezia",
+      "2027-01-24",
+      null,
+      "2027-01-23",
+      "18:00"
+    ],
+    [
+      "2027-01-24-as-roma-udinese",
+      "2027-01-24",
+      null,
+      "2027-01-23",
+      "20:45"
+    ],
+    [
+      "2027-01-24-como-napoli",
+      "2027-01-24",
+      null,
+      "2027-01-24",
+      "15:00"
+    ],
+    [
+      "2027-01-23-union-sg-beveren",
+      "2027-01-23",
+      null,
+      "2027-01-24",
+      "16:00"
+    ],
+    [
+      "2027-01-24-frosinone-ac-milan",
+      "2027-01-24",
+      null,
+      "2027-01-24",
+      "18:00"
+    ],
+    [
+      "2027-01-24-juventus-cagliari",
+      "2027-01-24",
+      null,
+      "2027-01-24",
+      "20:45"
+    ],
+    [
+      "2027-01-30-fc-augsburg-eintracht-frankfurt",
+      "2027-01-30",
+      null,
+      "2027-01-29",
+      "20:30"
+    ],
+    [
+      "2027-01-30-fsv-mainz-05-hamburger-sv",
+      "2027-01-30",
+      null,
+      "2027-01-30",
+      "15:30"
+    ],
+    [
+      "2027-01-30-bayern-munich-schalke-04",
+      "2027-01-30",
+      null,
+      "2027-01-30",
+      "18:30"
+    ],
+    [
+      "2027-01-30-borussia-dortmund-tsg-hoffenheim",
+      "2027-01-30",
+      null,
+      "2027-01-31",
+      "17:30"
+    ],
+    [
+      "2027-01-30-anderlecht-la-gantoise",
+      "2027-01-30",
+      null,
+      "2027-01-31",
+      "18:30"
+    ],
+    [
+      "2027-01-30-1-fc-cologne-vfb-stuttgart",
+      "2027-01-30",
+      null,
+      "2027-01-31",
+      "19:30"
+    ]
+  ]
+}

@@ -1,20 +1,24 @@
 import { describe, expect, it } from 'vitest';
 import { seedFixtures } from '../src/data/fixtures.js';
 import { newFixtures } from '../src/data/newFixtures.js';
-import audit from '../docs/data/fixtures-catalogue-2026-11-24.json';
+import audit from '../docs/data/fixtures-catalogue-2026-12-22.json';
 import { buildWeekends } from '../src/lib/weekends.js';
 
 const fixtures = [...seedFixtures, ...newFixtures];
 const sources = new Map(audit.fixtures.map(row => [row.fixture_key, row]));
 
-describe('rapprochement du catalogue et des sources du 11 novembre', () => {
-  it('conserve les 56 clubs receveurs sélectionnés et ajoute janvier dans les six pays', () => {
+describe('rapprochement du catalogue et des sources du 22 décembre', () => {
+  it('conserve les 56 clubs receveurs sélectionnés et ajoute février et mars dans les six pays', () => {
     for (const [country, clubs] of Object.entries(audit.reviewed_clubs)) {
       expect([...new Set(fixtures.filter(m => m.country === country).map(m => m.home))].sort()).toEqual(clubs);
-      expect(fixtures.some(m => m.country === country && m.date.startsWith('2027-01'))).toBe(true);
+      expect(fixtures.some(m => m.country === country && m.date.startsWith('2027-02'))).toBe(true);
+      expect(fixtures.some(m => m.country === country && m.date.startsWith('2027-03'))).toBe(true);
     }
-    expect(fixtures.filter(m => m.date.startsWith('2027-01'))).toHaveLength(audit.counts.january);
-    expect(audit.counts.january).toBe(121);
+    for (const [month, count] of [['2027-01', audit.counts.january], ['2027-02', audit.counts.february], ['2027-03', audit.counts.march]]) {
+      expect(fixtures.filter(m => m.date.startsWith(month))).toHaveLength(count);
+    }
+    expect(audit.counts.february + audit.counts.march).toBe(191);
+    expect(fixtures.every(m => m.date >= audit.cutoff)).toBe(true);
   });
 
   it('dispose d’une preuve de contrôle pour chaque rencontre, sans doublon d’affiche', () => {
@@ -22,7 +26,7 @@ describe('rapprochement du catalogue et des sources du 11 novembre', () => {
     expect(new Set(fixtures.map(m => `${m.country}|${m.home}|${m.away}`)).size).toBe(fixtures.length);
     for (const match of fixtures) {
       const evidence = sources.get(match.fixture_key);
-      expect(evidence?.feed_url).toMatch(/^https:\/\/site\.api\.espn\.com\//);
+      expect(evidence?.feed_url).toMatch(/^https:\/\/site(\.web)?\.api\.espn\.com\//);
       expect(match.verified_source_url).toBe(evidence.official_source_url || evidence.event_url);
       expect(match.verified_at).toBe(audit.checked_at);
     }

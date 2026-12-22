@@ -86,9 +86,9 @@ describe('audit de fiabilité des matchs', () => {
     const all = [...seedFixtures,...newFixtures];
     const fridays = all.filter(m => m.date_confirmed && weekendFriday(getWeekend(m.date)) === m.date);
     expect(fridays.length).toBeGreaterThan(0);
-    expect(fridays.every(m => m.verified_source_url.startsWith('https://') && m.verified_at.startsWith('2026-11-24'))).toBe(true);
+    expect(fridays.every(m => m.verified_source_url.startsWith('https://') && m.verified_at.startsWith('2026-12-22'))).toBe(true);
     expect(all.map(markFixtureVerification)).toEqual(all);
-    expect(all.every(m => m.date >= '2026-11-24' && m.date <= '2027-01-31')).toBe(true);
+    expect(all.every(m => m.date >= '2026-12-22' && m.date <= '2027-03-31')).toBe(true);
     expect(all.every(m => [0,5,6].includes(new Date(m.date+'T12:00:00Z').getUTCDay()))).toBe(true);
   });
   it('une ancienne date ne réapplique aucune confirmation retirée par le nouvel audit', () => {
